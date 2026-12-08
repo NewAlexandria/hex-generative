@@ -36,3 +36,6 @@
 [submodule "hexx"]
 	path = hexx
 	url = https://github.com/ManevilleF/hexx
+[submodule "Ebayednoob"]
+	path = Ebayednoob
+	url = https://github.com/BioChainAI/Ebayednoob.git

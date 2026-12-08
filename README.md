@@ -18,3 +18,8 @@ I was recently moved by some work on hex-grid pattern generation, and I decided 
 graph control panel UIs
 
 * https://github.com/jagenjo/litegraph.js
+
+toroidal / quaternion geometric codex (submodule: `Ebayednoob/`)
+
+* https://github.com/BioChainAI/Ebayednoob
+* https://biochainai.github.io/Ebayednoob/Pages/Nested%20Harmonic%20Cocoon/Minds%20Eye%20Interface/Enochian-Structure.html
